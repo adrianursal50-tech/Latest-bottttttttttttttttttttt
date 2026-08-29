@@ -1,0 +1,5 @@
+{
+  "grace_minutes": 60.0,
+  "warn1_minutes": 1440.0,
+  "warn2_minutes": 360.0
+}
