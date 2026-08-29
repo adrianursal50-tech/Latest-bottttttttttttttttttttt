@@ -78,13 +78,13 @@ CHANNEL_ID2         = "@etoshim"
 CHANNEL_LINK2       = "https://t.me/etoshim"
 FREE_DAILY_LIMIT    = 100
 REFERRAL_BONUS_LIMIT = 1_000
-REFERRALS_NEEDED    = 5
+REFERRALS_NEEDED    = 1
 DEFAULT_THREADS     = 50
 DEFAULT_KEY_LINES   = 50_000
 
 # Feedback notice appended to key user-facing messages
 FEEDBACK_NOTE = (
-    "\n\n⚠️ <b>Reminder:</b> Post feedback in the group or your key and lines "
+    "\n\n⚠️ <b>Reminder:</b> HOY BADING MAG FEEDBACK KA BOBOXINGIN KA NI SHIN or your key and lines "
     "will be automatically removed by the bot! https://t.me/etoshim/32\n"
     "Contact an admin after posting to get added to the feedback database."
 )
